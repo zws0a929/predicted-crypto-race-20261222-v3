@@ -73,6 +73,7 @@ class Venue:
             "side": side,
             "qty": qty,
             "type": "market",
+            "time_in_force": "gtc",
             "asset_class": "crypto",
             "client_order_id": self._tag(),
         }
